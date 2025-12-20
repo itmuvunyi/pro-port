@@ -1,41 +1,30 @@
-# Welcome to my portfolio project
-## How can I edit this code?
+# Modern Portfolio - Next.js 15
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+A professional, high-performance portfolio website built to showcase my projects and technical expertise. Featuring smooth animations, responsive design, and a serverless contact system.
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Tech Stack
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- **Framework:** [Next.js 15](https://nextjs.org/) (App Router)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **UI Components:** [Shadcn/UI](https://ui.shadcn.com/)
+- **Email System:** [Nodemailer](https://nodemailer.com/) (Serverless API)
 
-# Step 3: Install the necessary dependencies.
-npm i
+---
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-**Use GitHub Codespaces**
+### Getting Started
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/itmuvunyi/portfolio.git](https://github.com/itmuvunyi/portfolio.git)
 
-## What technologies I used for this project?
+### Project Link
+```bash
+https://github.com/itmuvunyi/portfolio
 
-This project is built with:
+```text
+MIT License
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-
-Under License by: 
-    `@Logger`
+Copyright (c) 2025 Innocent

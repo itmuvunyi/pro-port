@@ -15,7 +15,7 @@ const Home = () => {
         <div className="text-center xl:text-left order-2 xl:order-0">
           <span className="text-xl">Software Developer</span>
           <h1 className="h1 mb-6">
-            Hello I'm <br /> <span className="text-accent-custom">Logger Dev</span>
+            Hello I'm <br /> <span className="text-accent-custom">Innocent Tito Muvunyi</span>
           </h1>
 
           <p className="max-w-[500px] mb-9 text-white/80">Turning ideas and words into functional 
@@ -25,18 +25,20 @@ const Home = () => {
             <div className="flex flex-col xl:flex-row items-center gap-8">
               <a
               href="/assets/cv/InnocentMuvunyi_CV.pdf"
+              download="InnocentMuvunyi_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
+              className="inline-block"
           >
-              <Button 
-              variant="outline"
-              size="lg"
-              className="uppercase flex items-center gap-2"
-              >
-                <span>Download CV</span>
-                <FiDownload className="text-xl"/>
-              </Button>
-              </a>
+        <Button 
+          variant="outline" 
+          size="lg" 
+          className="uppercase flex items-center gap-2"
+    >
+    <span>Download CV</span>
+        <FiDownload className="text-xl"/>
+          </Button>
+            </a>
               <div className="mb-8 xl:mb-0">
                 <Social
                   containerStyles="flex gap-6"

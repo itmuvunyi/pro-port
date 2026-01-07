@@ -8,25 +8,31 @@ const services = [
     num: "01",
     title: "Web Developer",
     description: "Design and develop responsive, modern websites using clean, scalable code tailored to client and business needs.",
-    href: ""
+    href: "#"
   },
   {
     num: "02",
     title: "Full-Stack Development",
     description: "Build complete web applications from front-end to back-end, including databases, APIs, and authentication.",
-    href: ""
+    href: "#"
   },
   {
     num: "03",
-    title: "Frontend Development",
-    description: "Lorem ipsum, dolor sit amet consectetur adipisicing elit. veritatis",
-    href: ""
+    title: "Backend & API Development",
+    description: "Develop secure and efficient server-side logic, RESTful APIs, and database integrations.",
+    href: "#"
   },
   {
     num: "04",
-    title: "SEO",
-    description: "Lorem ipsum, dolor sit amet consectetur adipisicing elit. veritatis",
-    href: ""
+    title: "Website Maintenance & Optimization",
+    description: "Improve existing websites by fixing bugs, enhancing performance, and optimizing for speed and SEO.",
+    href: "#"
+  },
+  {
+    num: "05",
+    title: "Freelance & Contract Development",
+    description: "Provide flexible development support for startups, individuals, and teams on short-term or long-term projects.",
+    href: "#"
   },
 ];
 

@@ -37,9 +37,9 @@ const experience = {
   items: [
     { company: "Ida Tech", position: "Web Developer", duration: "Feb 2023 - May 2023" },
     { company: "Future Interns", position: "Full Stack Developer Intern", duration: "Dec 2025 - Jan 2026" },
-    { company: "Twine", position: "Freelance Full Stack Developer", duration: "2025 - Present" },
+    { company: "Brainiacs", position: "Full Stack Developer", duration: "Sept 2024 - Aug 2025" },
     { company: "BrightForth", position: "Web Developer", duration: "Sept 2023 - Feb 2025" },
-    { company: "Twine", position: "Freelance Full Stack Developer", duration: "2025 - Present" },
+    { company: "Twine", position: "Freelance Logo Designer", duration: "2025 - Present" },
     { company: "Twine", position: "Freelance Full Stack Developer", duration: "2025 - Present" },
   ],
 };
@@ -47,7 +47,7 @@ const experience = {
 const education = {
   icon: "/assets/resume/cap.svg",
   title: "My education",
-  description: "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+  description: "Bachelor's student in Software Engineering with hands-on experience in web and full-stack development.",
   items: [
     {
       institution: "African Leadership University",
@@ -79,7 +79,7 @@ const education = {
 
 const skills = {
   title: "My Skills",
-  description: "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+  description: "A strong set of front-end and full-stack skills focused on building modern, responsive, and scalable web applications.",
   skillsList: [
     { icon: <FaHtml5 />, name: "html 5" },
     { icon: <FaCss3 />, name: "css 3" },

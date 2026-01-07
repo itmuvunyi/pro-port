@@ -23,37 +23,37 @@ import WorkSliderBtns from "@/components/WorkSliderBtns";
 const projects = [
   {
     num: "01",
-    category: "frontend",
+    category: "Frontend",
     title: "project 1",
-    description: "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
-    stack: [{ name: "Html 5"}, { name: "Css 3"}, {
-      name: "Javascript" }],
+    description: "A web platform developed to showcase the activities, initiatives, and impact of the Afican Leadership University Think Tank `Academic avengers`, highlighting research, discussions, and collaborative projects.",
+    stack: [{ name: "Next.js"}, { name: "Tailwind CSS"}, {
+      name: "TypeScript" }],
       image: "/assets/work/c.png",
-      live: "",
-      github: "",
+      live: "https://academ-aven.vercel.app/",
+      github: "https://github.com/itmuvunyi/academ-aven",
   },
 
   {
     num: "02",
     category: "fullstack",
     title: "project 2",
-    description: "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
-    stack: [{ name: "Next.js"}, { name: "Tailwind.css"}, {
-      name: "Node.js" }],
+    description: "FarmHub is a comprehensive digital platform designed to empower farmers by bridging the gap between technology and agriculture. It combines an equipment rental system, a farmer-to-farmer marketplace, and AI-powered pest diagnosis to enhance productivity and market access.",
+    stack: [{ name: "React 17"}, { name: "Tailwind.css"}, {
+      name: "Java Spring Boot" }],
       image: "/assets/work/b.png",
-      live: "",
-      github: "",
+      live: "https://farm-hub4.vercel.app/",
+      github: "https://github.com/k10-j/farm_hub",
   },
 
   {
     num: "03",
     category: "frontend",
     title: "project 3",
-    description: "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
-    stack: [{ name: "Next.js"}, { name: "Tailwind.css"}],
+    description: "Built a livestream system with real-time data handling powered by Socket.IO, a TypeScript and Express.js backend, and a responsive Tailwind CSS frontend.",
+    stack: [{ name: "TypeScript"}, { name: "Socket.io"}, { name: "Tailwind.css"}],
       image: "/assets/work/a.png",
       live: "",
-      github: "",
+      github: "https://github.com/itmuvunyi/Live-stream",
   },
 ]
 

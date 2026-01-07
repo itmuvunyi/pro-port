@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 import { CiMenuFries } from 'react-icons/ci';
 
 const Links = [
-  { name: 'home', path: '/home' },
+  { name: 'home', path: '/' },
   { name: 'services', path: '/services' },
   { name: 'resume', path: '/resume' },
   { name: 'work', path: '/work' },
@@ -25,7 +25,7 @@ const MobileNav = () => {
       <SheetContent className="flex flex-col">
         {/* Logo */}
         <div className="mt-32 mb-40 text-center text-2xl">
-          <Link href="/home">
+          <Link href="/">
             <h1 className='text-4xl font-semibold'>
               Logger <span className='text-accent-custom'>.</span>
             </h1>
@@ -37,7 +37,7 @@ const MobileNav = () => {
             <Link
               href={link.path} 
               key={index}
-              className={`${link.path === pathname ? "text-accent-custom border-b-2 border-accent-custom" : ""} text-xl capitalize hover:text-accent-custom transition-all`} // ✅ fixed: conditional class
+              className={`${link.path === pathname ? "text-accent-custom border-b-2 border-accent-custom" : ""} text-xl capitalize hover:text-accent-custom transition-all`}
             >
               {link.name}
             </Link>

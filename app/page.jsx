@@ -22,31 +22,32 @@ const Home = () => {
             code and real-world applications.
             </p>
             {/* btn and socials */}
-            <div className="flex flex-col xl:flex-row items-center gap-8">
-              <a
-              href="/assets/cv/InnocentMuvunyi_CV.pdf"
-              download="InnocentMuvunyi_CV.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block"
-          >
-        <Button 
-          variant="outline" 
-          size="lg" 
-          className="uppercase flex items-center gap-2"
+           {/* btn and socials */}
+<div className="flex flex-col xl:flex-row items-center gap-8">
+  <a
+    href="/assets/cv/cv.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-block"
+  >
+    <Button 
+      variant="outline" 
+      size="lg" 
+      className="uppercase flex items-center gap-2"
     >
-    <span>Download CV</span>
-        <FiDownload className="text-xl"/>
-          </Button>
-            </a>
-              <div className="mb-8 xl:mb-0">
-                <Social
-                  containerStyles="flex gap-6"
-                  iconStyles="w-9 h-9 border border-accent-custom rounded-full flex 
-                  justify-center items-center text-accent-custom text-base hover:bg-accent-custom hover:text-primary-custom transition-all duration-500"
-               />
-                </div>
-            </div>
+      <span>Download CV</span>
+      <FiDownload className="text-xl"/>
+    </Button>
+  </a>
+  
+  <div className="mb-8 xl:mb-0">
+    <Social
+      containerStyles="flex gap-6"
+      iconStyles="w-9 h-9 border border-accent-custom rounded-full flex 
+      justify-center items-center text-accent-custom text-base hover:bg-accent-custom hover:text-primary-custom transition-all duration-500"
+    />
+  </div>
+</div>
         </div>
         {/* photo */}
         <div className="order-1 xl:order-0 mb-8 xl:mb-0">

@@ -16,7 +16,7 @@ const stats = [
         text: "Technologies mastered",
     },
     {
-        num: 686,
+        num: 750,
         text: "code commits",
     },
 ];

@@ -20,7 +20,7 @@ const about = {
   title: "About me",
   description: "A driven software engineering student focused on building reliable, user-centered applications and continuously growing through real-world problem solving",
   info: [
-    { fieldName: "Name", fieldValue: "Logger Dev" },
+    { fieldName: "Name", fieldValue: "Innocent Tito Muvunyi" },
     { fieldName: "Phone", fieldValue: "(+250) 798 636 824" },
     { fieldName: "Experience", fieldValue: "3+ Years" },
     { fieldName: "Nationality", fieldValue: "Rwandan" },
@@ -55,25 +55,25 @@ const education = {
       duration: "Sept 2024 - Present",
     },
     {
-      institution: "African Leadership University",
-      degree: "BSc in Software Engineering",
-      duration: "Sept 2024 - Present",
+      institution: "Mulindi TVET School",
+      degree: "Software Development",
+      duration: "2020 - 2023",
     },
-    {
-      institution: "African Leadership University",
-      degree: "BSc in Software Engineering",
-      duration: "Sept 2024 - Present",
-    },
-    {
-      institution: "African Leadership University",
-      degree: "BSc in Software Engineering",
-      duration: "Sept 2024 - Present",
-    },
-    {
-      institution: "African Leadership University",
-      degree: "BSc in Software Engineering",
-      duration: "Sept 2024 - Present",
-    },
+    // {
+    //   institution: "African Leadership University",
+    //   degree: "BSc in Software Engineering",
+    //   duration: "Sept 2024 - Present",
+    // },
+    // {
+    //   institution: "African Leadership University",
+    //   degree: "BSc in Software Engineering",
+    //   duration: "Sept 2024 - Present",
+    // },
+    // {
+    //   institution: "African Leadership University",
+    //   degree: "BSc in Software Engineering",
+    //   duration: "Sept 2024 - Present",
+    // },
   ],
 };
 

@@ -7,18 +7,18 @@ const services = [
   {
     num: "01",
     title: "Web Developer",
-    description: "Lorem ipsum, dolor sit amet consectetur adipisicing elit. veritatis",
+    description: "Design and develop responsive, modern websites using clean, scalable code tailored to client and business needs.",
     href: ""
   },
   {
     num: "02",
-    title: "UI/UX Design",
-    description: "Lorem ipsum, dolor sit amet consectetur adipisicing elit. veritatis",
+    title: "Full-Stack Development",
+    description: "Build complete web applications from front-end to back-end, including databases, APIs, and authentication.",
     href: ""
   },
   {
     num: "03",
-    title: "Logo Design",
+    title: "Frontend Development",
     description: "Lorem ipsum, dolor sit amet consectetur adipisicing elit. veritatis",
     href: ""
   },

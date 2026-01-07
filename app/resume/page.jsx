@@ -123,15 +123,15 @@ export default function Resume() {
                   {experience.description}
                 </p>
                 <ScrollArea className="h-[400px]">
-                  <ul className="grid grid-cols-1 lg:grid-cols-2 gap-[20px] pr-4">
+                  <ul className="grid grid-cols-1 lg:grid-cols-2 gap-\[20px\] pr-4">
                     {experience.items.map((item, index) => (
-                      <li key={index} className="bg-[#232329] min-h-[160px] py-6 px-8 rounded-xl flex flex-col justify-center items-center lg:items-start gap-1">
+                      <li key={index} className="bg-[#232329] min-h-\[160px\] py-6 px-8 rounded-xl flex flex-col justify-center items-center lg:items-start gap-1">
                         <span className="text-accent-custom text-sm">{item.duration}</span>
                         <h3 className="text-lg md:text-xl max-w-[260px] text-center lg:text-left leading-tight">
                           {item.position}
                         </h3>
                         <div className="flex items-center gap-2 mt-2">
-                          <span className="w-[6px] h-[6px] rounded-full bg-accent-custom"></span>
+                          <span className="w-\[6px\] h-\[6px\] rounded-full bg-accent-custom"></span>
                           <p className="text-white/60 text-sm">{item.company}</p>
                         </div>
                       </li>
@@ -148,15 +148,15 @@ export default function Resume() {
                   {education.description}
                 </p>
                 <ScrollArea className="h-[400px]">
-                  <ul className="grid grid-cols-1 lg:grid-cols-2 gap-[20px] pr-4">
+                  <ul className="grid grid-cols-1 lg:grid-cols-2 gap-\[20px\] pr-4">
                     {education.items.map((item, index) => (
-                      <li key={index} className="bg-[#232329] min-h-[160px] py-6 px-8 rounded-xl flex flex-col justify-center items-center lg:items-start gap-1">
+                      <li key={index} className="bg-[#232329] min-h-\[160px\] py-6 px-8 rounded-xl flex flex-col justify-center items-center lg:items-start gap-1">
                         <span className="text-accent-custom text-sm">{item.duration}</span>
                         <h3 className="text-lg md:text-xl max-w-[260px] text-center lg:text-left leading-tight">
                           {item.degree}
                         </h3>
                         <div className="flex items-center gap-2 mt-2">
-                          <span className="w-[6px] h-[6px] rounded-full bg-accent-custom"></span>
+                          <span className="w-\[6px\] h-\[6px\] rounded-full bg-accent-custom"></span>
                           <p className="text-white/60 text-sm">{item.institution}</p>
                         </div>
                       </li>
